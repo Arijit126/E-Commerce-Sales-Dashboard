@@ -39,7 +39,7 @@ This project presents an interactive E-Commerce Sales Dashboard developed using 
 ## Repository Contents
 - `.pbix` – Power BI dashboard file.
 - `Screenshots/` – Dashboard preview.
-- `Dataset/` – Source dataset (if permitted).
+- `Dataset/` – Source dataset.
 
 ## Conclusion
 This project demonstrates the use of Power BI to transform e-commerce sales data into an interactive dashboard for business performance monitoring and analysis.
