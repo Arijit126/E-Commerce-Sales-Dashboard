@@ -5,7 +5,7 @@ This project presents an interactive E-Commerce Sales Dashboard developed using 
 
 ## Dashboard Preview
 
-(Screenshots/dashboard-overview.png)
+<img src ="Screenshot (134).png" />
 
 ## Key Performance Indicators (KPIs)
 - **Total Sales Amount:** 438K
